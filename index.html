@@ -441,10 +441,10 @@ tbody td{padding:11px 14px;border-bottom:1px solid var(--bd);text-align:center;v
   .home-hero h1{font-size:1.9rem;}
   .home-hero::after{display:none;}
   .home-cards{grid-template-columns:1fr;border-top:none;}
-  .hcard{border-right:none;border-top:1px solid var(--bd);min-height:auto;padding:28px 24px;flex-direction:row;align-items:center;gap:18px;}
-  .hcard-icon{margin-bottom:0;flex-shrink:0;width:52px;height:52px;font-size:2rem;}
+  .hcard{border-right:none;border-top:1px solid var(--bd);min-height:auto;padding:22px 20px;flex-direction:row;align-items:center;gap:16px;}
+  .hcard-icon{margin-bottom:0;flex-shrink:0;width:48px;height:48px;font-size:1.8rem;}
   .hcard p{font-size:0.8rem;}
-  .hcard-btn{margin-top:10px;padding:8px 16px;font-size:0.79rem;}
+  .hcard-btn{margin-top:8px;padding:7px 14px;font-size:0.78rem;}
   .admin-grid{grid-template-columns:1fr;}
   .modal-grid{grid-template-columns:1fr;}
   .pg-horiz{grid-template-columns:1fr;}
@@ -459,12 +459,43 @@ tbody td{padding:11px 14px;border-bottom:1px solid var(--bd);text-align:center;v
   .nav-brand{font-size:0.9rem;}
   .nav-center{display:none;}
   .nav-home{padding:7px 12px;font-size:0.75rem;}
-  .home-hero{padding:24px 20px;}
-  .home-hero h1{font-size:1.5rem;}
-  .hero-sub-stats{gap:20px;}
-  .hero-sub-stat .n{font-size:1.5rem;}
-  .hcard{padding:22px 18px;}
-  .hcard-icon{width:44px;height:44px;font-size:1.7rem;}
+
+  /* ── 홈 히어로: 텍스트 압축 ── */
+  .home-hero{padding:20px 18px 22px;}
+  .home-hero h1{font-size:1.35rem;margin-bottom:6px;}
+  .home-hero p{display:none;} /* 긴 설명 숨김 */
+  .hero-badge{font-size:0.62rem;padding:3px 10px;margin-bottom:8px;}
+  .hero-sub-stats{gap:16px;margin-top:18px;}
+  .hero-sub-stat .n{font-size:1.35rem;}
+  .hero-sub-stat .l{font-size:0.65rem;}
+
+  /* ── 홈 카드: 슬림 메뉴 버튼형 ── */
+  .home-cards{padding:14px;gap:8px;background:var(--bg);}
+  .hcard{
+    padding:14px 16px;
+    flex-direction:row;
+    align-items:center;
+    gap:14px;
+    border-radius:12px;
+    border:1px solid var(--bd) !important;
+    border-top:none !important;
+    min-height:unset;
+  }
+  .hcard::before{display:none;}
+  /* 색상 좌측 보더 유지 */
+  .hcard.c1{border-left:4px solid var(--p) !important;}
+  .hcard.c2{border-left:4px solid var(--ok) !important;}
+  .hcard.c3{border-left:4px solid var(--acc) !important;}
+  .hcard-icon{
+    width:40px;height:40px;font-size:1.5rem;
+    margin-bottom:0;flex-shrink:0;border-radius:10px;
+  }
+  .hcard h2{font-size:0.9rem;margin-bottom:0;}
+  .hcard p{display:none;} /* 긴 설명 숨김 */
+  .hcard-btn{display:none;} /* 버튼 숨기고 카드 전체가 버튼 */
+  .menu-arrow{display:flex;margin-left:auto;font-size:1.1rem;color:var(--mu);flex-shrink:0;}
+
+  /* ── 기타 모바일 ── */
   .frow{grid-template-columns:1fr;}
   .frow.col3{grid-template-columns:1fr;}
   .pg-opts{grid-template-columns:1fr;}
